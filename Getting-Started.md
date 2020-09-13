@@ -16,3 +16,4 @@ On the first launch the app does the following:
 ### Starting the Honeypot Service
 
 To start the honeypot service, the device must be connected to WiFi or to an LTE/4G Network. The current support for LTE/4G is minimal. The honeypot service of the app can be started from the home screen using the switch.  
+
