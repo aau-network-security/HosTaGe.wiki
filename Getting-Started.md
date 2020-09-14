@@ -1,5 +1,3 @@
-## Welcome to the HosTaGe wiki!
-
 # Getting Started!
 
 ## Getting the app
