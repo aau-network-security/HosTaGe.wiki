@@ -15,8 +15,11 @@ On the first launch the app does the following:
 
 ## HosTaGe App Menu
 
-The app has 6 important fragments - Overview (homescreen), Threat Map, Records, Statistics, Services, Profiles, and Settings. Each fragment is described below sections.
+The app has 6 important fragments - Overview (homescreen), Threat Map, Records, Statistics, Services, Profiles, and Settings. 
+
 ![menu](https://github.com/sastry17/HosTaGe-Wiki/blob/master/img/menu.jpg)
+
+Each fragment is described below sections.
 
 ## Home Screen (Overview Fragment)
 
