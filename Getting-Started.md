@@ -30,6 +30,7 @@ The home screen of the app has an Android bot. The bot exhibits three states thr
 
 By default when the honeypot service is started on a new network, the android bot starts with a cheerful animation that suggests that the network is safe. The current state of the network can also be checked by double-tapping on the bot. On detecting an attack, the android bot starts to jump in a panic with a bee around it. This is to notify the user that an attack has been detected. The bot exhibits the panic mode for a detected attack for a period of 15 minutes. Following this period, the bot exhibits a warning animation that notifies the user that the network is infected. HosTaGe also stores the infected networks in its database so that the user is notified whenever the app is connected to an infected network.
 
+![safe](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/safe.gif) ![alert](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/alert.gif)![warn](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/warn.gif)
 
 
 
