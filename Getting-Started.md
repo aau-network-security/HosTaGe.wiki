@@ -32,6 +32,9 @@ By default when the honeypot service is started on a new network, the android bo
 
 ![safe](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/safe.gif) ![alert](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/alert.gif)![warn](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/warn.gif)
 
+### Connection Information
+The information button on the overview screen provides information about the network name, network device MAC, local and external IP of the device. 
+![Connection](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/IP.jpg)
 
 
 ### Threat Map
