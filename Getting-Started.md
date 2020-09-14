@@ -13,6 +13,11 @@ On the first launch the app does the following:
 2. Check if the device is rooted, and if rooted, ask for root permissions. This permission is for running services on default ports. If the device is not rooted, the services will not run on default ports. 
 3. Ask for the use of location permissions since the app needs WiFi / LTE to work. The app also uses the location permission for accessing the user location for Threat Map.
 
+## HosTaGe App Menu
+
+The app has 6 important fragments - Overview (homescreen), Threat Map, Records, Statistics, Services, Profiles, and Settings. Each fragment is described below sections.
+![menu](https://github.com/sastry17/HosTaGe-Wiki/blob/master/img/menu.jpg)
+
 ## Home Screen (Overview Fragment)
 
 ### Starting the Honeypot Service
@@ -36,6 +41,9 @@ By default when the honeypot service is started on a new network, the android bo
 The information button on the overview screen provides information about the network name, network device MAC, local and external IP of the device. 
 
 ![Connection_info](https://github.com/sastry17/HosTaGe-Wiki/blob/master/img/IP.jpg)
+
+
+
 
 
 ### Threat Map
