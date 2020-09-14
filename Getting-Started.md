@@ -58,3 +58,9 @@ The Threat Map shows an overview of the attacks recorded on specific networks on
 The Records fragment lists the attacks detected on HosTaGe. It provides attack information like attacker IP, port and packet content. The records also list the detailed communication between the attacker and HosTaGe. 
 
 ![record](https://github.com/sastry17/HosTaGe-Wiki/blob/master/gif/records.gif)
+
+## Statistics
+
+The Statistics fragment provides a quick statistical visualization of the attacks recorded based on attacked protocol, SSID.
+
+![statistics](https://github.com/sastry17/HosTaGe-Wiki/blob/master/gif/statistics.gif)
