@@ -1,5 +1,3 @@
-# Getting Started!
-
 ## Getting the app
 
 Download the HosTaGe app from the [Play Store](https://play.google.com/store/apps/details?id=dk.aau.netsec.hostage) or from the [Github releases](https://github.com/aau-network-security/HosTaGe/releases) (apk)
