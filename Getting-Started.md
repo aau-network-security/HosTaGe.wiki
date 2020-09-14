@@ -47,8 +47,8 @@ The information button on the overview screen provides information about the net
 
 
 
-
-
-### Threat Map
+## Threat Map
 
 The Threat Map shows an overview of the attacks recorded on specific networks on the map. This helps in having an overview of vulnerable networks in a region. 
+
+![threatMap](https://github.com/sastry17/HosTaGe-Wiki/blob/master/img/threat_map.jpg)
