@@ -19,7 +19,7 @@ On the first launch the app does the following:
 
 To start the honeypot service, the device must be connected to WiFi or to an LTE/4G Network. The current support for LTE/4G is minimal. The honeypot service of the app can be started from the home screen using the switch. By default, the "Paranoid" profile is started which emulates all the protocols in HosTaGe.
 
-![home](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/home_swicth.jpg)
+![home_sw](https://github.com/sastry17/HosTaGe-Wiki/blob/master/img/home_swicth.jpg)
 
 ### Attack States
 
@@ -30,12 +30,12 @@ The home screen of the app has an Android bot. The bot exhibits three states thr
 
 By default when the honeypot service is started on a new network, the android bot starts with a cheerful animation that suggests that the network is safe. The current state of the network can also be checked by double-tapping on the bot. On detecting an attack, the android bot starts to jump in a panic with a bee around it. This is to notify the user that an attack has been detected. The bot exhibits the panic mode for a detected attack for a period of 15 minutes. Following this period, the bot exhibits a warning animation that notifies the user that the network is infected. HosTaGe also stores the infected networks in its database so that the user is notified whenever the app is connected to an infected network.
 
-![safe](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/safe.gif) ![alert](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/alert.gif)![warn](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/warn.gif)
+![safe_bot](https://github.com/sastry17/HosTaGe-Wiki/blob/master/gif/safe.gif) ![alert_bot](https://github.com/sastry17/HosTaGe-Wiki/blob/master/gif/alert.gif)![warn_bot](https://github.com/sastry17/HosTaGe-Wiki/blob/master/gif/warn.gif)
 
 ### Connection Information
 The information button on the overview screen provides information about the network name, network device MAC, local and external IP of the device. 
 
-![Connection](https://github.com/aau-network-security/HosTaGe/blob/master/wiki/IP.jpg)
+![Connection_info](https://github.com/sastry17/HosTaGe-Wiki/blob/master/img/IP.jpg)
 
 
 ### Threat Map
